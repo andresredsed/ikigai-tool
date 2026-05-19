@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body { background-color: #FAF8F3; color: #1A1A1A; }
+
+.reflective { font-family: Georgia, Cambria, "Times New Roman", serif; }
+.ui { font-family: Inter, system-ui, sans-serif; }
+
+textarea, input { font-family: Georgia, Cambria, "Times New Roman", serif; }
+
+::selection { background-color: #2C3E50; color: #FAF8F3; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 0.5s ease-out; }
